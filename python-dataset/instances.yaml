@@ -1,0 +1,26 @@
+anvil_version: 3.0
+
+dataset: python-dataset
+
+instances:
+
+  - instance_id: python-dataset.task-1
+    container_image: docker.io/shrutidss/anvil-images:python-dataset.task-1
+    docker_image: shrutidss/anvil-images:python-dataset.task-1
+    repo_url: https://github.com/example/python-dataset
+    test_directives: >-
+      cd /app/my-repo && python -m pytest task_tests.py -xvs
+
+  - instance_id: python-dataset.task-2
+    container_image: docker.io/shrutidss/anvil-images:python-dataset.task-2
+    docker_image: shrutidss/anvil-images:python-dataset.task-2
+    repo_url: https://github.com/example/python-dataset
+    test_directives: >-
+      cd /app/my-repo && python -m pytest task_tests.py -xvs
+
+  - instance_id: python-dataset.task-3
+    container_image: docker.io/shrutidss/anvil-images:python-dataset.task-3
+    docker_image: shrutidss/anvil-images:python-dataset.task-3
+    repo_url: https://github.com/example/python-dataset
+    test_directives: >-
+      cd /app/my-repo && python -m pytest task_tests.py -xvs

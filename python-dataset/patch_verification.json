@@ -1,0 +1,18 @@
+{
+  "passed": 3,
+  "failed": 0,
+  "tasks": [
+    {
+      "task": "python-dataset.task-1",
+      "status": "PASSED"
+    },
+    {
+      "task": "python-dataset.task-2",
+      "status": "PASSED"
+    },
+    {
+      "task": "python-dataset.task-3",
+      "status": "PASSED"
+    }
+  ]
+}

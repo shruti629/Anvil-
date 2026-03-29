@@ -1,0 +1,7 @@
+pyproject.toml
+anvil.egg-info/PKG-INFO
+anvil.egg-info/SOURCES.txt
+anvil.egg-info/dependency_links.txt
+anvil.egg-info/entry_points.txt
+anvil.egg-info/requires.txt
+anvil.egg-info/top_level.txt

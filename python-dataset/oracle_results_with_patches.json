@@ -1,0 +1,25 @@
+{
+  "total": 3,
+  "passed": 0,
+  "failed": 3,
+  "tasks": [
+    {
+      "task": "python-dataset.task-1",
+      "image": "shrutidss/anvil-images:python-dataset.task-1",
+      "status": "failed",
+      "output": "=== Before Patch ===\nImport error: No module named 'anvil'\n\n=== Applying Patch ===\nPatch apply failed, trying with --reject...\nPatch has conflicts\n\n=== After Patch ===\nImport error: No module named 'anvil'\n\n=== Running Tests ===\n/app/patch/test.sh: line 1: $'\\r': command not found\n/app/patch/test.sh: line 2: cd: $'/app/my-repo\\r': No such file or directory\n/app/patch/test.sh: line 3: $'\\r': command not found\n/app/patch/test.sh: line 15: $'\\r': command not found\nerror: utils.py: No such file or directory\n/app/patch/test.sh: line 19: $'{\\r': command not found\nChecking patch utils.py...\nerror: utils.py: No such file or directory\n/app/patch/test.sh: line 22: $'}\\r': command not found\n/app/patch/test.sh: line 23: $'\\r': command not found\n/app/patch/test.sh: line 36: $'\\r': command not found\n/app/patch/test.sh: line 40: 1\n: ambiguous redirect\n"
+    },
+    {
+      "task": "python-dataset.task-2",
+      "image": "shrutidss/anvil-images:python-dataset.task-2",
+      "status": "failed",
+      "output": "=== Before Patch ===\nImport error: No module named 'anvil'\n\n=== Applying Patch ===\nPatch apply failed, trying with --reject...\nPatch has conflicts\n\n=== After Patch ===\nImport error: No module named 'anvil'\n\n=== Running Tests ===\n/app/patch/test.sh: line 1: $'\\r': command not found\n/app/patch/test.sh: line 2: cd: $'/app/my-repo\\r': No such file or directory\n/app/patch/test.sh: line 3: $'\\r': command not found\n/app/patch/test.sh: line 15: $'\\r': command not found\nerror: utils.py: No such file or directory\n/app/patch/test.sh: line 19: $'{\\r': command not found\nChecking patch utils.py...\nerror: utils.py: No such file or directory\n/app/patch/test.sh: line 22: $'}\\r': command not found\n/app/patch/test.sh: line 23: $'\\r': command not found\n/app/patch/test.sh: line 36: $'\\r': command not found\n/app/patch/test.sh: line 40: 1\n: ambiguous redirect\n"
+    },
+    {
+      "task": "python-dataset.task-3",
+      "image": "shrutidss/anvil-images:python-dataset.task-3",
+      "status": "failed",
+      "output": "=== Before Patch ===\nImport error: No module named 'anvil'\n\n=== Applying Patch ===\nPatch apply failed, trying with --reject...\nPatch has conflicts\n\n=== After Patch ===\nImport error: No module named 'anvil'\n\n=== Running Tests ===\n/app/patch/test.sh: line 1: $'\\r': command not found\n/app/patch/test.sh: line 2: cd: $'/app/my-repo\\r': No such file or directory\n/app/patch/test.sh: line 3: $'\\r': command not found\n/app/patch/test.sh: line 15: $'\\r': command not found\nerror: utils.py: No such file or directory\n/app/patch/test.sh: line 19: $'{\\r': command not found\nChecking patch utils.py...\nerror: utils.py: No such file or directory\n/app/patch/test.sh: line 22: $'}\\r': command not found\n/app/patch/test.sh: line 23: $'\\r': command not found\n/app/patch/test.sh: line 36: $'\\r': command not found\n/app/patch/test.sh: line 40: 1\n: ambiguous redirect\n"
+    }
+  ]
+}

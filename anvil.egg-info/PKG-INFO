@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: anvil
+Version: 0.1.0
+Summary: AQ Project Anvil - SWE-Bench Pro Tasks
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: docker>=7.1.0
+Requires-Dist: litellm>=1.80.11
+Requires-Dist: modal>=1.2.6
+Requires-Dist: openai>=2.14.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: polars>=1.36.1
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: ruamel-yaml>=0.19.1
+Requires-Dist: tqdm>=4.65.0
+Requires-Dist: typer>=0.20.1
+Requires-Dist: yamllint>=1.37.1

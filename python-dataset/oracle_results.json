@@ -1,0 +1,28 @@
+{
+  "total": 3,
+  "passed": 0,
+  "failed": 3,
+  "tasks": [
+    {
+      "task": "python-dataset.task-1",
+      "image": "shrutidss/anvil-images:python-dataset.task-1",
+      "status": "failed",
+      "tests": [],
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.11.15, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python\ncachedir: .pytest_cache\nrootdir: /app\ncollecting ... collected 3 items\n\ntests/task_tests.py::test_validate_email_exists FAILED                   [ 33%]\ntests/task_tests.py::test_validate_email_valid FAILED                    [ 66%]\ntests/task_tests.py::test_validate_email_invalid FAILED                  [100%]\n\n===================="
+    },
+    {
+      "task": "python-dataset.task-2",
+      "image": "shrutidss/anvil-images:python-dataset.task-2",
+      "status": "failed",
+      "tests": [],
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.11.15, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python\ncachedir: .pytest_cache\nrootdir: /app\ncollecting ... collected 3 items\n\ntests/task_tests.py::test_parse_json_exists FAILED                       [ 33%]\ntests/task_tests.py::test_parse_json_imports FAILED                      [ 66%]\ntests/task_tests.py::test_parse_json_error_handling FAILED               [100%]\n\n===================="
+    },
+    {
+      "task": "python-dataset.task-3",
+      "image": "shrutidss/anvil-images:python-dataset.task-3",
+      "status": "failed",
+      "tests": [],
+      "output": "============================= test session starts ==============================\nplatform linux -- Python 3.11.15, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python\ncachedir: .pytest_cache\nrootdir: /app\ncollecting ... collected 3 items\n\ntests/task_tests.py::test_filter_by_range_exists FAILED                  [ 33%]\ntests/task_tests.py::test_filter_by_range_parameters FAILED              [ 66%]\ntests/task_tests.py::test_filter_by_range_logic PASSED                   [100%]\n\n===================="
+    }
+  ]
+}
